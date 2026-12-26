@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+dist/
+server/data/users.json
+server/data/orders.json
